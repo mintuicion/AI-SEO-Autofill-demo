@@ -1,0 +1,422 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AI SEO Autofill Demo 0.4.0\n"
+"Report-Msgid-Bugs-To: https://mintuicion.com\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%1$d of %2$d processed (%3$d%%) · <strong>%4$d</strong> left · estimated time remaining: <strong>%5$s</strong>"
+msgstr ""
+
+msgid "%d items scheduled. They are processed in the background (WooCommerce → Status → Scheduled Actions)."
+msgstr ""
+
+msgid "%s ago"
+msgstr ""
+
+msgid "(free-tier limit; it will be retried later)"
+msgstr ""
+
+msgid "(max. 3 in this demo)"
+msgstr ""
+
+msgid "(no image found)"
+msgstr ""
+
+msgid "(started %s ago)"
+msgstr ""
+
+msgid "1) Test with 3 items (saves nothing)"
+msgstr ""
+
+msgid "1. How to get the Gemini API key (free)"
+msgstr ""
+
+msgid "2) Process in batches (empty fields only)"
+msgstr ""
+
+msgid "2. How the plugin works"
+msgstr ""
+
+msgid "3. How to process the content you already had (in batches or manually)"
+msgstr ""
+
+msgid "4. Common errors"
+msgstr ""
+
+msgid "5. Free-tier limits and privacy"
+msgstr ""
+
+msgid "6. Supported content and SEO plugins"
+msgstr ""
+
+msgid "7. Media library (images)"
+msgstr ""
+
+msgid "<em>Generate SEO with AI (empty fields only)</em>: respects what is already written."
+msgstr ""
+
+msgid "<strong>\"The AI did not return valid JSON\" / \"empty fields\"</strong>: an occasional AI failure; it is retried automatically. If it always happens, try another model."
+msgstr ""
+
+msgid "<strong>\"The API key is missing\"</strong>: no key is configured. See point 1."
+msgstr ""
+
+msgid "<strong>%1$d</strong> tasks left in the queue · estimated time remaining: <strong>%2$s</strong>"
+msgstr ""
+
+msgid "<strong>Breadcrumb title:</strong> filled in with the same title as the page (or the name of the category or tag)."
+msgstr ""
+
+msgid "<strong>Categories, tags and other taxonomies:</strong> including product categories and tags. The AI uses the name, the description, the parent category and the titles of some of the items it contains. In their lists you will find the row link \"Generate SEO with AI\"."
+msgstr ""
+
+msgid "<strong>Content without SEO:</strong> for the posts, pages, products, categories or tags you select or process in a batch, a background task (Action Scheduler) generates the focus keyword, SEO title and meta description with AI. <strong>It never overwrites fields that already have text.</strong>"
+msgstr ""
+
+msgid "<strong>Content:</strong> posts, pages, WooCommerce products and any other public content type (tick them in \"Content types\"). The AI uses the title, the excerpt or the content and the categories."
+msgstr ""
+
+msgid "<strong>Demo version.</strong> It processes at most %1$d items in total (%2$d per batch); used so far: %3$d. It never overwrites existing texts and does not fill in items automatically on save. The full version has no limits and adds those features plus WP-CLI. Contact: <a href=\"%4$s\" target=\"_blank\" rel=\"noopener\">mintuicion.com</a>."
+msgstr ""
+
+msgid "<strong>Error 400 / 403 \"API key not valid\"</strong>: the key was copied wrongly, deleted or restricted. Create a new one in AI Studio."
+msgstr ""
+
+msgid "<strong>Error 404 / \"model not found\"</strong>: Google has changed or retired the model. Type in the \"Model\" field one that is available on the free tier according to AI Studio (for example <code>gemini-2.5-flash-lite</code> or <code>gemini-flash-lite-latest</code>)."
+msgstr ""
+
+msgid "<strong>Error 429</strong>: you have exceeded the free tier's per-minute or per-day limit. The plugin retries by itself; if it is the daily limit, wait until the next day."
+msgstr ""
+
+msgid "<strong>How:</strong> a reduced copy of the image (JPEG, PNG or WebP up to 3.5 MB) is sent to Google Gemini, which describes what it sees. Other formats are described from the file name and the place where the image is used. If you do not want images to be sent, untick \"Media library\" in the settings."
+msgstr ""
+
+msgid "<strong>I launched \"Generate SEO with AI\" and nothing happened</strong>: (1) look at the \"Latest errors\" table above; (2) remember the queue takes a while: wait 1-2 minutes and reload; (3) check WooCommerce → Status → Scheduled Actions (or Tools → Scheduled Actions), \"Pending\" tab (if it is still there, WP-Cron is not working; click \"Run\"); (4) if all the SEO fields already had text, the \"empty fields only\" option does nothing for that item."
+msgstr ""
+
+msgid "<strong>In batches (empty fields only):</strong> choose the content (everything, or only one type or taxonomy), enter the number (up to 3 in this demo) and click \"Process in batches\". It only fills in empty fields and never touches what is already written. When it finishes, you can launch another batch while the demo limit allows it."
+msgstr ""
+
+msgid "<strong>In batches:</strong> fills in only the empty fields of up to 3 items per batch (all content, or only one type or taxonomy), until the demo limit is reached."
+msgstr ""
+
+msgid "<strong>Keyword:</strong> 2-4 words taken from the title or name. <strong>SEO title:</strong> max. 60 characters. <strong>Meta description:</strong> 120-150 characters, a summary of the description or content."
+msgstr ""
+
+msgid "<strong>Manual (posts, pages, products...):</strong> go to the list (for example <em>Pages → All Pages</em> or <em>Products → All Products</em>), tick the ones you want and in \"Bulk actions\" choose:"
+msgstr ""
+
+msgid "<strong>Manual:</strong> in the list of posts, pages or products, tick the ones you want (up to 3) and in \"Bulk actions\" choose <em>Generate SEO with AI</em> (empty fields only). In the lists of categories, tags and other taxonomies, use the row link <em>Generate SEO with AI</em>."
+msgstr ""
+
+msgid "<strong>No supported SEO plugin was found.</strong> Install and activate Yoast SEO or Rank Math: the plugin needs one of them to store the generated texts."
+msgstr ""
+
+msgid "<strong>SEO plugins:</strong> Yoast SEO and Rank Math. With \"Automatic\" the plugin detects the active one (if both are active, Yoast is used unless you choose Rank Math in the settings). The texts are saved in that plugin's own fields, so they show up in its editor and on the website as usual."
+msgstr ""
+
+msgid "<strong>Secondary keywords (Rank Math):</strong> besides the focus keyword, 2-3 related keywords are added (Rank Math keeps them in the same field, separated by commas). Yoast SEO has no such field."
+msgstr ""
+
+msgid "<strong>Social fields:</strong> social title, social description and social image (Open Graph, used by Facebook, WhatsApp, LinkedIn...). The image is the featured image (in products, the main image or the first one in the gallery); if there is none, the first image found in the content; in categories, their thumbnail or the image of their first item. X (Twitter) normally reuses these values. You can switch them off in the settings."
+msgstr ""
+
+msgid "<strong>Test:</strong> click \"Test with 3 items\". It shows the result without saving anything. Check that you like the texts."
+msgstr ""
+
+msgid "<strong>The Gemini API key is missing.</strong> The plugin will not work until you set it up. See the <em>Help</em> section at the bottom of this page."
+msgstr ""
+
+msgid "<strong>The queue does not move</strong>: tasks depend on WP-Cron. Check that you do not have <code>DISABLE_WP_CRON</code> enabled without a real server cron, and that WooCommerce is active. You can force it from Scheduled Actions → \"Run\"."
+msgstr ""
+
+msgid "<strong>The test found no items with empty fields.</strong> If you expected to see some, look at the counter above: if it says 0, the plugin sees all the SEO fields (keyword, SEO title, meta description and social fields) already filled in on every item. Open one and check whether your SEO plugin has those fields with written text or only as a grey suggestion."
+msgstr ""
+
+msgid "<strong>The texts are saved but do not show on the website</strong>: clear the site cache (and, with Yoast, run <code>wp yoast index --reindex</code>)."
+msgstr ""
+
+msgid "<strong>What it fills in:</strong> for each image, the alt text, title, caption and description. The title is only replaced if it is empty or is just the file name."
+msgstr ""
+
+msgid "<strong>When:</strong> in batches from this screen (choose \"Media library (images)\" in the content selector) and from <em>Media → Library</em> in list view, with the bulk action. It works even if no SEO plugin is active."
+msgstr ""
+
+msgid "<strong>X (Twitter):</strong> with Yoast, the X title, description and image are filled in with the same values as Facebook; with Rank Math, X is set to use the Facebook data."
+msgstr ""
+
+msgid "AI SEO Autofill"
+msgstr ""
+
+msgid "AI SEO Autofill (Demo)"
+msgstr ""
+
+msgid "AI SEO Autofill: %d items queued. They are processed in the background (about 7 per minute); reload the page in a few minutes to see the result on each item."
+msgstr ""
+
+msgid "According to Google's terms, on the free tier the content you send may be used to improve their products, and there may be commercial-use restrictions. Review the Gemini API terms before using it at scale. If you prefer to avoid this, you can enable billing in Google Cloud (the cost per item is minimal)."
+msgstr ""
+
+msgid "Action Scheduler is not available (activate WooCommerce)."
+msgstr ""
+
+msgid "All selected content"
+msgstr ""
+
+msgid "Also fill in the breadcrumb title (the same as the page title)"
+msgstr ""
+
+msgid "Also fill in the social title, social description and social image (Facebook / X / WhatsApp)"
+msgstr ""
+
+msgid "Also fill in the title, alt text, caption and description of images (the AI looks at the image)"
+msgstr ""
+
+msgid "Alt text"
+msgstr ""
+
+msgid "Attempts"
+msgstr ""
+
+msgid "Automatic (detect the active one)"
+msgstr ""
+
+msgid "Breadcrumb title"
+msgstr ""
+
+msgid "Caption"
+msgstr ""
+
+msgid "Categories, tags, product categories and any other public taxonomy."
+msgstr ""
+
+msgid "Check that it works with the <strong>\"Test with 3 items\"</strong> button."
+msgstr ""
+
+msgid "Click <strong>Create API key</strong>. If it asks for a project, choose an existing one or <strong>\"Create API key in new project\"</strong>."
+msgstr ""
+
+msgid "Content types"
+msgstr ""
+
+msgid "Content:"
+msgstr ""
+
+msgid "Copy the key (it starts with <code>AIza...</code>). The free tier does not ask for a card."
+msgstr ""
+
+msgid "Currently in use: %s."
+msgstr ""
+
+msgid "Default: <code>gemini-flash-lite-latest</code> (an alias that points to the current Flash-Lite). If you get a model error, use one listed as free on aistudio.google.com, e.g. <code>gemini-2.5-flash-lite</code>."
+msgstr ""
+
+msgid "Defined in wp-config.php (WCSAID_API_KEY)."
+msgstr ""
+
+msgid "Demo limit reached: this demo version processes at most %d items in total."
+msgstr ""
+
+msgid "Description"
+msgstr ""
+
+msgid "Error"
+msgstr ""
+
+msgid "Errors are cleared automatically when the item is processed successfully. If you see an API key or model error, fix it in the settings and run the item again."
+msgstr ""
+
+msgid "Existing content"
+msgstr ""
+
+msgid "Follow the progress in <strong>WooCommerce → Status → Scheduled Actions</strong> (search for <code>wcsaid_process_item</code>) or in the \"Progress\" panel on this screen (bar, estimated time remaining, last item processed and average AI time; it refreshes by itself every 30 s). About 7 per minute are processed."
+msgstr ""
+
+msgid "For a single post, page or product, tick only that one."
+msgstr ""
+
+msgid "Gemini returned an empty response (%s)."
+msgstr ""
+
+msgid "Gemini's free tier has per-minute and per-day request limits that depend on the model and your project. Check them in AI Studio (usage limits screen)."
+msgstr ""
+
+msgid "Generate SEO with AI"
+msgstr ""
+
+msgid "Generate SEO with AI (empty fields only)"
+msgstr ""
+
+msgid "Generate image texts with AI (empty fields only)"
+msgstr ""
+
+msgid "Go to <a href=\"https://aistudio.google.com/apikey\" target=\"_blank\" rel=\"noopener\">aistudio.google.com/apikey</a> with your Google account (or to <a href=\"https://aistudio.google.com\" target=\"_blank\" rel=\"noopener\">aistudio.google.com</a>)."
+msgstr ""
+
+msgid "Google Gemini API key"
+msgstr ""
+
+msgid "Google's interface changes often and there may be no visible \"Get API key\" button. If so, look at the bottom left for the <strong>key icon</strong> (next to the bell, the gear and the magnifying glass), or in the left menu expand <strong>Dashboard → API keys</strong>."
+msgstr ""
+
+msgid "Help and troubleshooting"
+msgstr ""
+
+msgid "If it is defined in <code>wp-config.php</code>, it takes priority over the one saved on this screen."
+msgstr ""
+
+msgid "If the AI fails, it retries up to 5 times with increasing waits. The last error of each item is shown in the \"Latest errors\" table on this screen."
+msgstr ""
+
+msgid "If the key leaks, delete it in AI Studio and create a new one."
+msgstr ""
+
+msgid "If you change the SEO plugin, the fields already written in the other one are not copied: the plugin works with whichever is selected."
+msgstr ""
+
+msgid "If you have an item's edit page open while it is being processed, reload it before saving; otherwise you could save over it with the empty fields you saw."
+msgstr ""
+
+msgid "Image"
+msgstr ""
+
+msgid "Images are filled in in batches and from the media library list (each one counts towards the demo limit). A reduced copy of each image is sent to Google Gemini; untick this if you do not want that."
+msgstr ""
+
+msgid "Insufficient permissions."
+msgstr ""
+
+msgid "Item"
+msgstr ""
+
+msgid "Item not found."
+msgstr ""
+
+msgid "Items with some empty field: <strong>%1$d</strong> · Pending tasks in queue: <strong>%2$d</strong>"
+msgstr ""
+
+msgid "Keyword"
+msgstr ""
+
+msgid "Last batch completed: %d items"
+msgstr ""
+
+msgid "Last item processed:"
+msgstr ""
+
+msgid "Latest errors"
+msgstr ""
+
+msgid "Media library"
+msgstr ""
+
+msgid "Media library (images)"
+msgstr ""
+
+msgid "Meta description"
+msgstr ""
+
+msgid "Model"
+msgstr ""
+
+msgid "No batch is currently running."
+msgstr ""
+
+msgid "No content type or taxonomy is selected."
+msgstr ""
+
+msgid "No supported SEO plugin (Yoast SEO or Rank Math) is active."
+msgstr ""
+
+msgid "No supported SEO plugin is active."
+msgstr ""
+
+msgid "Number of items:"
+msgstr ""
+
+msgid "Optional. E.g.: \"Diving gear shop. Friendly, professional tone.\""
+msgstr ""
+
+msgid "Output language"
+msgstr ""
+
+msgid "Paste it in the \"API key\" field above and save, or (safer) add this line to <code>wp-config.php</code>, before \"That's all, stop editing!\":"
+msgstr ""
+
+msgid "Posts, pages, products and any other public content type. Only the ticked ones are filled in."
+msgstr ""
+
+msgid "Progress"
+msgstr ""
+
+msgid "Recommended: define <code>define('WCSAID_API_KEY','AIza...');</code> in wp-config.php."
+msgstr ""
+
+msgid "SEO plugin"
+msgstr ""
+
+msgid "SEO title"
+msgstr ""
+
+msgid "Schedule this batch of items?"
+msgstr ""
+
+msgid "Site context"
+msgstr ""
+
+msgid "Social"
+msgstr ""
+
+msgid "Social fields"
+msgstr ""
+
+msgid "Taxonomies"
+msgstr ""
+
+msgid "Test result"
+msgstr ""
+
+msgid "The AI did not return valid JSON."
+msgstr ""
+
+msgid "The AI returned empty fields."
+msgstr ""
+
+msgid "The Gemini API key is missing."
+msgstr ""
+
+msgid "The image is the featured image (for products, the main image; for categories, their thumbnail) or, if there is none, the first image found in the content."
+msgstr ""
+
+msgid "The page refreshes by itself every 30 seconds while there are tasks in the queue."
+msgstr ""
+
+msgid "Title"
+msgstr ""
+
+msgid "Total"
+msgstr ""
+
+msgid "Type"
+msgstr ""
+
+msgid "With some empty field"
+msgstr ""
+
+msgid "less than 1 min"
+msgstr ""
+
+msgid "no reason given"
+msgstr ""
+
+msgid "unknown error"
+msgstr ""
+
+msgid "· the AI took %1$s s (average %2$s s per item, %3$d processed in total)."
+msgstr ""
+
+msgid "•••••••• (saved)"
+msgstr ""
